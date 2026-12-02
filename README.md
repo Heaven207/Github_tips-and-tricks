@@ -1,6 +1,6 @@
 # Github_tips-and-tricks
 
-# Git Best Practices
+## Git Best Practices
 
 1. Commit changes regularly.
 2. Use descriptive commit messages.
